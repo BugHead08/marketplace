@@ -9,6 +9,7 @@ export default function Sidebar({ active }) {
       <h2 className="mb-3 text-lg font-bold">Create new listing</h2>
       <Link href="/create" className="flex gap-3 p-2"><Tag size={18} />Choose listing type</Link>
       <Link href="/" className="flex gap-3 p-2"><Tag size={18} />All listings</Link>
+      <Link href="/connect" className="flex gap-3 p-2"><Tag size={18} />Connect with Stripe</Link>
       <a href="mailto:?subject=Marketplace seller help" className="flex gap-3 p-2"><User size={18} />Seller help</a>
       <h2 className="mb-2 mt-4 text-lg font-bold">Categories</h2>
       <nav className="flex gap-1 overflow-x-auto md:flex-col">

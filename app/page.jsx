@@ -32,7 +32,7 @@ export default async function Home({ searchParams }) {
                 {l.image_url ? <img src={l.image_url} alt={l.title} className="aspect-square w-full bg-white object-contain" />
                   : <div className="aspect-square bg-slate-200" />}
                 <div className="p-4">
-                  <p className="text-lg font-bold">{money(l.price)}</p>
+                  <p className="text-lg font-bold">{money(l.price)}{l.sold && <span className="ml-2 rounded bg-red-100 px-2 text-sm text-red-800">Sold</span>}</p>
                   <p className="truncate">{l.title}</p>
                   <p className="text-sm text-slate-500">{l.location}</p>
                 </div>
